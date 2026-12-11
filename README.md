@@ -2,7 +2,7 @@
 
 # Omar Chellihi
 
-**Data Science · Recherche opérationnelle · Optimisation**
+**Data Science · Optimisation**
 
 Je prends un problème métier concret et j'en fais un modèle qui tourne.
 
@@ -88,9 +88,3 @@ Assistant conversationnel bilingue sur les ressources documentaires de l'univers
 | **2019 – 2025** | Licence et Master Recherche Opérationnelle — USTHB, Alger |
 
 ---
-
-<div align="center">
-
-![Statistiques](https://github-readme-stats.vercel.app/api?username=amarchellihi&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default)
-
-</div>
